@@ -27,7 +27,7 @@ diff '--color=auto' -urpN a/drivers/gpu/drm/amd/display/dc/dml/dsc/rc_calc_fpu.c
  		*p++ = (bpp <= 12) ? (-10) : ((bpp >= 15) ? (-8) : (-10 + dsc_roundf((bpp - 12) * (2 / 3.0))));
  		*p++ = -10;
 -		*p++ = (bpp <=  6) ? (-12) : ((bpp >=  8) ? (-10) : (-12 + dsc_roundf((bpp -  6) * (2 / 2.0))));
-+		*p++ = (bpp >=  8) ? (-12) : (-12 + dsc_roundf((bpp -  6) * (2 / 2.0)));
++		*p++ = (bpp <=  6) ? (-12) : ((bpp >=  8) ? (-12) : (-12 + dsc_roundf((bpp -  6) * (2 / 2.0))));
  		*p++ = -12;
  		*p++ = -12;
  		*p++ = -12;
